@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Future Predictor 🔮</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<div class="card">
+<div class="emoji">🔮</div>
+<h1>AI Future <span>Predictor</span></h1>
+<p>Apna naam likho, AI tumhara future batayega</p>
+<input id="name" placeholder="Apna Naam Likho - e.g. Ahmed">
+<select id="gender"><option>Larka 👦</option><option>Larki 👧</option></select>
+<input id="age" type="number" placeholder="Tumhari Age? - e.g. 20">
+<button onclick="predict()">🔮 Mera Future Dekho!</button>
+<p class="note">Just for Fun 😊 • Share with Friends!</p>
+</div>
+<div class="card result hidden" id="result">
+<div class="top2"><span>✨ Tumhara Future Report</span><span class="live">● LIVE</span></div>
+<h2 id="rName">Ahmed</h2>
+<p class="sub">AI ne tumhara future dekh liya hai...</p>
+<div class="item"><span>💼 Tumhari Job</span><b id="rJob"></b></div>
+<div class="item"><span>💰 Monthly Salary</span><b id="rSalary"></b></div>
+<div class="item"><span>🏠 Tumhara Ghar</span><b id="rHouse"></b></div>
+<div class="item"><span>🚗 Tumhari Gari</span><b id="rCar"></b></div>
+<div class="item"><span>💍 Shadi</span><b id="rMarry"></b></div>
+<div class="item"><span>🌍 Ghumne Jaoge?</span><b id="rTrip"></b></div>
+<div class="love"><span>❤️ Success Score</span><b id="rLove"></b></div>
+<button class="btn2" onclick="predict()">🔄 Dobara Dekho</button>
+<button class="btn3" onclick="share()">📤 Friend ko Bhejo</button>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
